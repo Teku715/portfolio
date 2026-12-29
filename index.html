@@ -123,6 +123,53 @@
             <h2 class="section-title">项目经历</h2>
 
             <div class="card">
+                <h3>🎧 saylen · 乡音档案（主项目）</h3>
+                <p class="card-meta">个人项目 · 2026.09–至今 · 独立全栈开发</p>
+                <p>为哈萨克语乡音留住"会说不会写"的发声：录音上传 → AI 转写哈语原文 + 中文翻译 → 人工校对 → 历史管理，独立完成前后端全链路。</p>
+                <ul class="highlights">
+                    <li>AI 转写走 Gemini 多模态，RabbitMQ 异步队列 + 3 次退避重试</li>
+                    <li>设计「AI 草稿 + 人工校对」工作流，人工修正后落库</li>
+                    <li>多表 RBAC 权限（跨级 403）、JWT 鉴权、阿里云 OSS、Docker 部署</li>
+                </ul>
+                <div class="tech">
+                    <span>Spring Boot</span>
+                    <span>MyBatis</span>
+                    <span>MySQL</span>
+                    <span>Redis</span>
+                    <span>RabbitMQ</span>
+                    <span>阿里云 OSS</span>
+                    <span>Gemini 多模态</span>
+                    <span>Docker</span>
+                </div>
+                <details class="video-wrap" style="background:#f0f0f0;border-radius:10px;padding:12px;margin:12px 0;">
+                    <summary style="cursor:pointer;color:#2563eb;font-size:0.9em;user-select:none;">▶ 点击播放演示视频（1 分 40 秒）</summary>
+                    <video controls style="width:100%;border-radius:6px;margin-top:10px;">
+                        <source src="saylen-demo.mp4" type="video/mp4">
+                        您的浏览器不支持 video 标签
+                    </video>
+                </details>
+            </div>
+
+            <div class="card">
+                <h3>🔍 乡音 RAG · 语音知识库问答</h3>
+                <p class="card-meta">个人项目 · 2026.11 · 独立开发</p>
+                <p>在 saylen 之上做"能问答的乡音档案"：基于转写语料构建知识库问答，支持中文提问、检索并生成带出处的回答。</p>
+                <ul class="highlights">
+                    <li>bge 向量 + BM25 混合检索 + RRF 融合 + CrossEncoder 重排，Recall@1 72%→78.5%</li>
+                    <li>Function Calling + 多轮记忆；低分直接拒答，防大模型瞎编</li>
+                </ul>
+                <div class="tech">
+                    <span>Python</span>
+                    <span>FastAPI</span>
+                    <span>bge 向量</span>
+                    <span>Milvus Lite</span>
+                    <span>BM25 / RRF</span>
+                    <span>CrossEncoder</span>
+                    <span>Gemini</span>
+                </div>
+            </div>
+
+            <div class="card">
                 <h3>🎨 丝路声绘 · AI 语音绘图</h3>
                 <p class="card-meta">七牛云 XEngineer 第四批 · 2026.06 · 独立开发者</p>
                 <p>哈萨克语 + 汉语纯语音绘图：为丝路草原场景上色、绘制毡房/太阳/树，支持声绘剧场回放。</p>
@@ -268,7 +315,7 @@
             <div class="card">
                 <h3>🎓 南京邮电大学</h3>
                 <p class="card-meta">2025级 · 大二</p>
-                <p>物联网学院 · 网络工程 &nbsp;|&nbsp; GPA 3.15 / 4.0 &nbsp;|&nbsp; 英语四级已通过</p>
+                <p>物联网学院 · 网络工程 &nbsp;|&nbsp; GPA 3.04 / 4.0 &nbsp;|&nbsp; 英语四级已通过</p>
             </div>
         </section>
 
